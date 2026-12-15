@@ -68,7 +68,7 @@ class AIEngine:
 
         extra_headers = {
             "HTTP-Referer": "https://opsguard.local",
-            "X-Title": "OpsGuard-TFM",
+            "X-Title": "OpsGuard-AI",
         }
 
         self.base_url = os.getenv("OPSGUARD_BASE_URL", "https://openrouter.ai/api/v1")
