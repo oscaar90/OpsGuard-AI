@@ -79,7 +79,7 @@ El campo `risk_score` (entero 0–10) permite gradación de riesgo en lugar de u
 
 Estos ficheros documentan el proceso de construcción del proyecto usando IA como herramienta de ingeniería. Cada prompt es una especificación técnica estructurada que se proporcionó a un LLM para implementar un módulo del sistema.
 
-Este artefacto materializa el módulo **"Flujo de Desarrollo con IA"** del plan de estudios del Máster: no solo se construyó un sistema que usa IA, sino que la IA fue parte integral del proceso de construcción.
+Este artefacto materializa el módulo **"Flujo de Desarrollo con IA"** del plan de estudios del título de Experto: no solo se construyó un sistema que usa IA, sino que la IA fue parte integral del proceso de construcción.
 
 ### Inventario
 

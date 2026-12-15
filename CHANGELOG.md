@@ -10,7 +10,7 @@ Cada entrada está vinculada a su Pull Request en GitHub para trazabilidad compl
 
 ### Changed
 
-- **`README.md`, `README_ES.md`, `CHANGELOG.md`** - El pie del proyecto describe correctamente la formación de origen: proyecto final del título de Experto en Desarrollo de Software con IA (Universidad Isabel I), en lugar de "Master's Thesis (TFM)".
+- **`README.md`, `README_ES.md`, `CHANGELOG.md`** - El pie del proyecto describe correctamente la formación de origen: proyecto final del título de Experto en Desarrollo de Software con IA (Universidad Isabel I), en lugar de la descripción anterior.
 
 ### Fixed
 
@@ -68,7 +68,7 @@ El modelo de amenaza original de OpsGuard asumia que el actor que abre un PR es 
 
 ## [1.0.2] - 2026-03-01 · Operational Alerting Sprint
 
-> Ciclo de mejora de CI/CD iniciado tras la segunda evaluacion TFM (9.85/10). El criterio **CI/CD y DevOps** obtuvo 9.5/10 con una observacion concreta: "El job de notificacion en caso de bloqueo (Slack, email, o un GitHub Issue automatico) que mencione en la primera revision sigue sin estar. En produccion un equipo necesita saber cuando OpsGuard bloquea algo, no solo verlo en los logs de CI." Este sprint cierra ese eslabón del ciclo operacional.
+> Ciclo de mejora de CI/CD iniciado tras la segunda evaluacion del proyecto final del título de Experto (9.85/10). El criterio **CI/CD y DevOps** obtuvo 9.5/10 con una observacion concreta: "El job de notificacion en caso de bloqueo (Slack, email, o un GitHub Issue automatico) que mencione en la primera revision sigue sin estar. En produccion un equipo necesita saber cuando OpsGuard bloquea algo, no solo verlo en los logs de CI." Este sprint cierra ese eslabón del ciclo operacional.
 
 ### Added
 
@@ -112,7 +112,7 @@ Los 5 Issues quedan abiertos en el repositorio como evidencia permanente. Los PR
 
 ## [1.0.0] - 2026-03-01 · Prompt Engineering Documentation Sprint
 
-> Ciclo de mejora de documentación iniciado tras el análisis de brechas del informe de evaluación TFM. El criterio **Documentación** obtuvo un 9.0/10 (gap de −1.0 pt) con una observación concreta: "La documentación del directorio `prompts/` brilla por su ausencia. El sistema de prompts es una parte crítica de la inteligencia del sistema." Este sprint cierra esa brecha y completa el ciclo de mejora de calidad del TFM.
+> Ciclo de mejora de documentación iniciado tras el análisis de brechas del informe de evaluación del proyecto final del título de Experto. El criterio **Documentación** obtuvo un 9.0/10 (gap de −1.0 pt) con una observación concreta: "La documentación del directorio `prompts/` brilla por su ausencia. El sistema de prompts es una parte crítica de la inteligencia del sistema." Este sprint cierra esa brecha y completa el ciclo de mejora de calidad del proyecto final.
 
 ### Added
 
@@ -124,7 +124,7 @@ Los 5 Issues quedan abiertos en el repositorio como evidencia permanente. Los PR
 
 ## [0.9.0] - 2026-03-01 · GitHub Action Marketplace Sprint
 
-> Ciclo de mejora de originalidad e impacto iniciado tras el análisis de brechas del informe de evaluación TFM. Los criterios **Originalidad e Impacto Potencial** (9.0/10, gap −1.0) y **CI/CD y DevOps** (9.5/10, gap −0.5) señalaban la misma deuda: OpsGuard existía como proyecto interno pero no como producto reutilizable. Este sprint completa la última milla: publica OpsGuard como GitHub Action disponible en el Marketplace y añade el workflow de release automático que convierte cada tag semántico en un artefacto versionado.
+> Ciclo de mejora de originalidad e impacto iniciado tras el análisis de brechas del informe de evaluación del proyecto final del título de Experto. Los criterios **Originalidad e Impacto Potencial** (9.0/10, gap −1.0) y **CI/CD y DevOps** (9.5/10, gap −0.5) señalaban la misma deuda: OpsGuard existía como proyecto interno pero no como producto reutilizable. Este sprint completa la última milla: publica OpsGuard como GitHub Action disponible en el Marketplace y añade el workflow de release automático que convierte cada tag semántico en un artefacto versionado.
 
 ### Added
 
@@ -144,7 +144,7 @@ Los 5 Issues quedan abiertos en el repositorio como evidencia permanente. Los PR
 
 ## [0.8.0] - 2026-03-01 · AI Model Benchmark Sprint
 
-> Ciclo de mejora de integración de IA iniciado tras el análisis de brechas del informe de evaluación TFM. El criterio **Integración de Inteligencia Artificial** obtuvo un 9.5/10 (gap de −0.5 pts) porque ADR-0003 declaraba como objetivo una comparativa empírica entre modelos que nunca se materializó en datos reales. Este sprint cierra esa deuda: se ejecuta el benchmark sobre los 4 fixtures de Gate 2 y se documentan los resultados con métricas de detección, latencia y coste.
+> Ciclo de mejora de integración de IA iniciado tras el análisis de brechas del informe de evaluación del proyecto final del título de Experto. El criterio **Integración de Inteligencia Artificial** obtuvo un 9.5/10 (gap de −0.5 pts) porque ADR-0003 declaraba como objetivo una comparativa empírica entre modelos que nunca se materializó en datos reales. Este sprint cierra esa deuda: se ejecuta el benchmark sobre los 4 fixtures de Gate 2 y se documentan los resultados con métricas de detección, latencia y coste.
 
 ### Added
 
@@ -156,7 +156,7 @@ Los 5 Issues quedan abiertos en el repositorio como evidencia permanente. Los PR
 
 ## [0.7.0] - 2026-03-01 · Competitive Positioning Sprint
 
-> Ciclo de mejora de propuesta de valor iniciado tras el análisis de brechas del informe de evaluación TFM. El criterio **Concepto y Propuesta de Valor** obtuvo un 9.5/10 (gap de −0.5 pts) porque la narrativa de producto no contextualizaba OpsGuard frente al ecosistema de herramientas existentes (Semgrep, Gitleaks, Trivy). Este sprint añade la comparativa que Brais pedía para redondear la propuesta diferencial.
+> Ciclo de mejora de propuesta de valor iniciado tras el análisis de brechas del informe de evaluación del proyecto final del título de Experto. El criterio **Concepto y Propuesta de Valor** obtuvo un 9.5/10 (gap de −0.5 pts) porque la narrativa de producto no contextualizaba OpsGuard frente al ecosistema de herramientas existentes (Semgrep, Gitleaks, Trivy). Este sprint añade la comparativa que Brais pedía para redondear la propuesta diferencial.
 
 ### Added
 
@@ -187,7 +187,7 @@ Los 5 Issues quedan abiertos en el repositorio como evidencia permanente. Los PR
 
 ## [0.5.0] - 2026-03-01 · Code Quality Sprint
 
-> Ciclo de mejora de implementación iniciado tras el análisis de brechas del informe de evaluación TFM. El criterio **Implementación del Código** obtuvo un 8.5/10 (gap de −1.5 pts) por tres decisiones de implementación incompletas: el `SYSTEM_PROMPT` hardcodeado en lugar de externalizado, la falta de documentación formal de la deuda técnica del truncado de diff, y la ausencia de auditoría automática de dependencias en CI.
+> Ciclo de mejora de implementación iniciado tras el análisis de brechas del informe de evaluación del proyecto final del título de Experto. El criterio **Implementación del Código** obtuvo un 8.5/10 (gap de −1.5 pts) por tres decisiones de implementación incompletas: el `SYSTEM_PROMPT` hardcodeado en lugar de externalizado, la falta de documentación formal de la deuda técnica del truncado de diff, y la ausencia de auditoría automática de dependencias en CI.
 
 ### Added
 
@@ -209,7 +209,7 @@ Los 5 Issues quedan abiertos en el repositorio como evidencia permanente. Los PR
 
 ## [0.4.0] - 2026-03-01 · Testing Coverage Sprint
 
-> Ciclo de mejora de calidad iniciado tras el análisis de brechas del informe `docs/PLAN_MEJORA_TFM_BraisMoure.md`. El criterio **Testing y Calidad** obtuvo un 8.0/10 (gap de −2.0 pts) por tres carencias concretas: ausencia de tests para `src/ai.py`, inexistencia de un gate de cobertura mínima en CI y falta de tests de integración end-to-end. Este sprint las cierra.
+> Ciclo de mejora de calidad iniciado tras el análisis de brechas del informe de evaluación del proyecto final del título de Experto. El criterio **Testing y Calidad** obtuvo un 8.0/10 (gap de −2.0 pts) por tres carencias concretas: ausencia de tests para `src/ai.py`, inexistencia de un gate de cobertura mínima en CI y falta de tests de integración end-to-end. Este sprint las cierra.
 
 ### Added
 
@@ -366,11 +366,11 @@ Los 5 Issues quedan abiertos en el repositorio como evidencia permanente. Los PR
 
 ### Docs
 
-- **[PR #18]** Aclaración en `README.md` sobre el método de entrega de la API Key al profesorado (referencia al PDF adjunto en la entrega del TFM).
+- **[PR #18]** Aclaración en `README.md` sobre el método de entrega de la API Key al profesorado (referencia al PDF adjunto en la entrega del proyecto final).
 
 ---
 
-## [0.1.0] - 2026-02-01/02 · TFM Final Delivery
+## [0.1.0] - 2026-02-01/02 · Final Project Delivery
 
 > Versión de entrega académica. Incluye el motor de análisis híbrido completo, documentación de arquitectura (ADRs), evidencias de ejecución y configuración de CI/CD.
 
@@ -387,7 +387,7 @@ Los 5 Issues quedan abiertos en el repositorio como evidencia permanente. Los PR
 
 ### Docs
 
-- **[PR #12–16]** Documentación técnica completa: `README.md`, `.env.example`, estructura de proyecto, ADRs refinados y evidencias de ejecución para validación del TFM.
+- **[PR #12–16]** Documentación técnica completa: `README.md`, `.env.example`, estructura de proyecto, ADRs refinados y evidencias de ejecución para validación del proyecto final.
 
 ### Chore
 

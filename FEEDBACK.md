@@ -1,5 +1,7 @@
 # FEEDBACK.md - Análisis Técnico del Proyecto OpsGuard-AI
 
+> **Nota:** documento histórico; se conserva tal como se escribió. «TFM» se refiere al proyecto final del título de Experto en Desarrollo de Software con IA (Universidad Isabel I).
+
 > Documento de revisión interna generado para identificar áreas de mejora antes de la defensa del TFM.
 > Alcance: análisis estático del código fuente, configuración, tests, documentación y coherencia arquitectónica.
 

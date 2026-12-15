@@ -79,7 +79,7 @@ efficiency_ratio = output_tokens / input_tokens
 - **Decisiones basadas en datos**: Selección de modelo justificada empíricamente
 - **Presupuestación precisa**: Estimación fiable del coste mensual/anual
 - **Optimización continua**: Identificación de prompts ineficientes
-- **Valor académico**: Datos cuantitativos para la defensa del TFM
+- **Valor académico**: Datos cuantitativos para la defensa del proyecto final del título de Experto
 - **Transparencia**: Los usuarios conocen el coste real de cada ejecución
 
 ### Negativas

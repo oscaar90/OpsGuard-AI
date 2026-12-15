@@ -1,5 +1,5 @@
 # Role
-Act as a Principal Software Architect for a critical University Master's Project (TFM).
+Act as a Principal Software Architect for the final project of a university Expert certificate programme.
 
 # Task
 We need to document critical architectural decisions using the **ADR (Architecture Decision Record)** format.
@@ -24,7 +24,7 @@ Create three markdown files in the `docs/adr/` folder.
 
 ## Decision 3: FinOps & Observability Strategy
 * **Context:** LLM inference costs and latency are critical factors for CI/CD pipelines. A slow or expensive check will be rejected by engineering teams. We need empirical data to choose the right model (e.g., Gemini Flash vs Claude Sonnet).
-* **Decision:** The system will implement a "Verbose Telemetry Mode" by default. It will log strict metrics for every interaction: Input Tokens, Output Tokens, Time-To-First-Token (TTFT), and Total Latency. This data will be used to calculate the "Cost per Run" and justify the model selection in the final thesis.
+* **Decision:** The system will implement a "Verbose Telemetry Mode" by default. It will log strict metrics for every interaction: Input Tokens, Output Tokens, Time-To-First-Token (TTFT), and Total Latency. This data will be used to calculate the "Cost per Run" and justify the model selection in the final project.
 * **Status:** Accepted.
 
 # Output Format
