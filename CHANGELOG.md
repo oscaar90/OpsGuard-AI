@@ -6,6 +6,18 @@ Cada entrada está vinculada a su Pull Request en GitHub para trazabilidad compl
 
 ---
 
+## [Unreleased]
+
+### Changed
+
+- **`README.md`, `README_ES.md`, `CHANGELOG.md`** - El pie del proyecto describe correctamente la formación de origen: proyecto final del título de Experto en Desarrollo de Software con IA (Universidad Isabel I), en lugar de "Master's Thesis (TFM)".
+
+### Fixed
+
+- **`CHANGELOG.md`** - Faltaba registrar el cambio de licencia de la PR #77 (2026-03-18): `LICENSE` pasó de Elastic License 2.0 a **AGPLv3**, con licencia comercial aparte para entornos corporativos cerrados. La entrada [1.0.4] describe la licencia vigente en esa versión; la actual es la doble licencia AGPLv3 + comercial que indica el README.
+
+---
+
 ## [1.0.5] - 2026-03-06 · AI Agent Threat Vector Sprint
 
 > Documentacion y validacion de un nuevo vector de amenaza emergente: agentes de IA autonomos (Copilot Workspace, Cursor Agent, Devin, OpenClaw) con acceso de escritura al repositorio. Este sprint cierra la brecha entre el modelo de amenaza original (desarrollador humano) y el modelo de amenaza actual (agente de IA con repo write access y capacidad de abrir PRs de forma autonoma).
@@ -400,4 +412,4 @@ Cada cambio pasa por una **Pull Request independiente** con descripción técnic
 
 ---
 
-**TFM - Máster en Desarrollo con IA** | Óscar Sánchez Pérez | 2026
+**Proyecto final del Experto en Desarrollo de Software con IA (Universidad Isabel I)** | Óscar Sánchez Pérez | 2026

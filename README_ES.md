@@ -234,7 +234,7 @@ Para licenciamiento comercial: **oscar@oscarsperez.com**
 ---
 
 <p align="center">
-  <em>Desarrollado como Trabajo Fin de Máster (TFM) — calificado como <strong>Apto</strong>.</em>
+  <em>Desarrollado como proyecto final del título de Experto en Desarrollo de Software con Inteligencia Artificial (Universidad Isabel I).</em>
   <br/>
   <a href="https://github.com/oscaar90/OpsGuard-AI/issues">Issues</a> · <a href="mailto:oscar@oscarsperez.com">Contacto</a>
 </p>
